@@ -6,7 +6,8 @@ from users.serializers import UserSerializer
 
 
 class UserCreateAPIView(CreateAPIView):
-    """Контроллер создания, просмотра, удаления, изменения пользователя."""
+    """Контроллер создания пользователя."""
+
     serializer_class = UserSerializer
     queryset = User.objects.all()
     permission_classes = (AllowAny,)
